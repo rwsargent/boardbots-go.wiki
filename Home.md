@@ -9,7 +9,7 @@ Quoridor's board is modeled as a 19x19 grid, where each cell represents a square
 
 # API
 `MovePawn(PlayerPosition, Destination) error`
-t
+
 `PlaceBarrier(PlayerPosition, Destination) error` 
 
 # Implementation
