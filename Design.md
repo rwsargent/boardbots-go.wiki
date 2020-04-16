@@ -1,0 +1,2 @@
+# Design
+This wiki will be a living record of how I want to design the system. It goes without saying it will be out of date the moment a page is submitted, but it will help me put my thoughts on paper, and collaborate with any interested parties. 
